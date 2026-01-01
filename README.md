@@ -50,8 +50,8 @@ Spis zmian oraz poprzednie wersje są dostępne w serwisie
 [GitHub](https://github.com/pkpkbud/mury/releases).
 
 ```
-LICENCJA © 2023÷2025 PKPKBUD
-============================
+LICENCJA © 2023÷2026 PKPKBUD Paweł Kowalski Projektowanie Konstrukcji Budowlanych
+=================================================================================
 Moduł podlega ochronie prawa autorskiego bez udzielania jakiejkolwiek gwarancji.
 Podczas jego tworzenia, autor posługiwał się aktualnymi normami z biblioteki PKN,
 poprzez Portal Polskiej Izby Inżynierów Budownictwa oraz literaturą techniczną,
