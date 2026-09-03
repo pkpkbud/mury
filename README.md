@@ -1,4 +1,4 @@
-# Ściany murowe w ABC
+# Ściany murowe
 
 [Zakup](#zakup) | [Instalacja](#instalacja) | [Wideo](#wideo) | [Instrukcja](#instrukcja) | [Kontakt](#kontakt)
 
